@@ -79,4 +79,4 @@ Lets you get meta information about a connected device:
 
 `{"message":{"numPorts":4,"version":"0.3.0","hwversion":"esp32","custom":"","capabilities":{"p":true,"ps":true,"vib":"true"}},"success":true}`
 
-See [Device | Meta](Device | Meta) for more info
+See [Device | Meta](Device%20|%20Meta) for more info
