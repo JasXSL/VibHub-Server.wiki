@@ -2,7 +2,7 @@ All communications between a Device, Server, and App are done through tasks.
 
 | Task | Args | REST | Websocket | Sender -> Receiver | Description |
 |---|---|---|---|---|---|
-| p | (string)hex_bytes |  | X | App -> Server, Server -> Device | Sends a hex string to set the intensity of all motors. When sent from app to server, the first byte is the device to target. When sent to the device, each byte is a motor, little endian. Ex: Device -> Server `00FFAA00FF` sets the first controlled device's motors to Motor1: FF, motor2: 00, Motor3: AA, Motor4 FF | 
+| p | (string)hex_bytes |  | X | App -> Server, Server -> Device | Sends a hex string to set the intensity of all motors. When sent from app to server, the first byte is the device to target. When sent to the device, each byte is a motor, big endian. Ex: Device -> Server `00FFAA00FF` sets the first controlled device's motors to Motor1: FF, motor2: AA, Motor3: 00, Motor4 FF | 
 | ps | (string)hex_bytes | | X | App -> Server, Server -> Device | Similar to above, but you send blocks of 2 bytes where the first byte is the motor and the second byte is the PWM value. When sent from the device, the first value is the device to target. Ex: Device -> Server `0001FF03AA` targets the first controlled device and sets its second port to FF and 4th port to AA. |
 | vib | (obj)[program](Device-%7C-REST-Program-API#vib) | X | X | Server -> Device | Sends a vib program object to the device. |
 | id | (str)deviceID / (obj){id:(str)deviceID, [...meta_keys](Device%20\|%20Meta)} | | X | Device -> Server | Sent from a device to the server to list itself on the server. |
