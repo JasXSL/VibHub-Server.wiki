@@ -1,4 +1,12 @@
-Welcome to the VibHub-Client wiki!
+Welcome to the VibHub developer wiki! Before we start, let's go over some terms:
+
+| Term | Explanation |
+|---|---|
+| Device | This is the physical hardware VibHub |
+| App | The code that sends vibration instructions to the Device |
+| Server | This is the server that relays messages between the Device and the App |
+| deviceID | A unique ID for each Device that allows the App to communicate with it |
+
 
 # Related repositories
 
