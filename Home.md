@@ -25,8 +25,8 @@ The VibHub consists of 3 parts:
 
 # App documentation
 
-* [REST Program API](REST-Program-API)
-* [Websocket API](Websocket-API)
+* [REST Program API](Server-%7C-REST-Program-API)
+* [Websocket API](Server-%7C-Websocket-API)
 
 
 # Server documentation
