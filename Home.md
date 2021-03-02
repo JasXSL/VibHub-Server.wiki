@@ -25,3 +25,7 @@ Welcome to the VibHub developer wiki! Before we start, let's go over some terms:
 * [REST Program API](Server-%7C-REST-Program-API)
 * [Websocket API](Server-%7C-Websocket-API)
 * [VibHub Tasks](Tasks)
+
+# Server documentation
+
+* [Design Abstract](Server-%7C-Design-Abstract)
