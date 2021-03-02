@@ -19,13 +19,6 @@ Welcome to the VibHub developer wiki! Before we start, let's go over some terms:
 | [Browser Example](https://github.com/JasXSL/VibHub-SocketDemo) | Example browser app that you can run from a harddrive |
 
 
-# Introduction
-
-The VibHub consists of 3 parts:
-
-1. The VibHub. This is your physical hardware, referred to as the Device
-2. The App. This is the program that sends vibration instructions to your Device.
-3. The Server. This is the server that connects the VibHub and App and relays messages between them.
 
 # API Documentation
 
