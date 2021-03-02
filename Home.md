@@ -19,14 +19,8 @@ The VibHub consists of 3 parts:
 2. The App. This is the program that sends vibration instructions to your Device.
 3. The Server. This is the server that connects the VibHub and App and relays messages between them.
 
-
-# Device documentation
-
-
-# App documentation
+# API Documentation
 
 * [REST Program API](Server-%7C-REST-Program-API)
 * [Websocket API](Server-%7C-Websocket-API)
-
-
-# Server documentation
+* [VibHub Tasks](Tasks)
