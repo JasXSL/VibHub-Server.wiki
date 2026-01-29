@@ -1,7 +1,8 @@
 # WIKI MOVED
 
-## Please note that up to date documentation can be found at wiki.vibhub.io
+## Please note that up to date documentation can be found at [wiki.vibhub.io](https://wiki.vibhub.io)
 
+This wiki is left here for legacy reasons.
 
 
 Welcome to the VibHub developer wiki! Before we start, let's go over some terms:
